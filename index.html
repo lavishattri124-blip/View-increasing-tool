@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>50 Screen YouTube Player</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="topbar">
+    <h2>▶ 50 Screens</h2>
+    <div class="stats">
+      <span>◉ <b id="loadedCount">0</b></span>
+      <span>⏱ <b id="timer">0s</b></span>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="controls">
+    <h3>YouTube Video Player</h3>
+    <p>Paste YouTube URLs below. Enter one URL per line for different videos.</p>
+
+    <textarea id="videoUrls" placeholder="Paste YouTube Shorts or long video URLs here..."></textarea>
+
+    <div class="buttons">
+      <button id="createBtn">Create 50 Screens</button>
+      <button id="autoBtn">Load All Muted</button>
+      <button id="stopBtn" class="stop">Stop All</button>
+    </div>
+
+    <p class="note">You can also play videos individually by pressing Play.</p>
+  </section>
+
+  <div class="screen-heading">
+    <h3>All Video Screens</h3>
+    <span id="screenCount">50 Screens</span>
+  </div>
+
+  <section id="videoGrid" class="video-grid"></section>
+</main>
+
+<script src="game.js"></script>
+</body>
+</html>
